@@ -5,7 +5,7 @@
 window.MEMBERS = [
   {
     id: 'gabriel', name: 'Gabriel', initial: 'G', emoji: '👑',
-    roblox: '', avatar: '',
+    roblox: 'chinitocanson2020', avatar: 'img/avatars/gabriel.webp',
     accent: '#ffd700', accent2: '#ff9f1c', rgb: '255,215,0',
     hud: 'OWNER · FUNDADOR', badge: '👑 OWNER FUNDADOR',
     kicker: 'OWNER · FUNDADOR · EL ORIGEN',
@@ -15,7 +15,7 @@ window.MEMBERS = [
   },
   {
     id: 'saeed', name: 'Saeed', initial: 'S', emoji: '⚡',
-    roblox: '', avatar: '',
+    roblox: 'Camilaxwx', avatar: 'img/avatars/saeed.webp',
     accent: '#bf5bff', accent2: '#7a5cff', rgb: '191,91,255',
     hud: 'DEV · CO-OWNER', badge: '⚡ DEV CO-OWNER',
     kicker: 'DEV · CO-OWNER · ARQUITECTO DIGITAL',
@@ -26,7 +26,7 @@ window.MEMBERS = [
   },
   {
     id: 'jero', name: 'Jero', initial: 'J', emoji: '😎',
-    roblox: '', avatar: '',
+    roblox: 'superjero256', avatar: 'img/avatars/jero.webp',
     accent: '#00d4ff', accent2: '#4d7cff', rgb: '0,212,255',
     hud: 'CO-OWNER · EL RELAJADO', badge: '🔱 CO-OWNER',
     kicker: 'CO-OWNER · EL RELAJADO · PILAR DEL CLAN',
@@ -36,7 +36,7 @@ window.MEMBERS = [
   },
   {
     id: 'juan', name: 'Juan Alejandro', initial: 'J', emoji: '🌈', rainbow: true,
-    roblox: '', avatar: '',
+    roblox: 'fysjalahg10', avatar: 'img/avatars/juan.webp',
     accent: '#ff3d71', accent2: '#ff8a3d', rgb: '255,61,113',
     hud: 'CO-OWNER · EL GAY', badge: '🌈 CO-OWNER',
     kicker: 'CO-OWNER · AUTÉNTICO · SIN FILTROS',
@@ -56,7 +56,7 @@ window.MEMBERS = [
   },
   {
     id: 'akiro', name: 'Akiro', initial: 'A', emoji: '🛡️',
-    roblox: '', avatar: '',
+    roblox: 'MIKELEX_9809', avatar: 'img/avatars/akiro.webp',
     accent: '#2dffb0', accent2: '#00c2a8', rgb: '45,255,176',
     hud: 'ADMIN · REPRESENTANTE', badge: '🛡️ ADMIN',
     kicker: 'ADMIN · ORDEN Y APOYO DEL CLAN',
