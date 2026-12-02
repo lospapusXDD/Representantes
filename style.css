@@ -190,7 +190,7 @@ a{color:inherit;text-decoration:none;}
 .arrow:hover{color:#fff;border-color:var(--cyan);}
 .arrow-prev{left:clamp(10px,1.6vw,26px);}.arrow-next{right:clamp(10px,1.6vw,26px);}
 .arrow[hidden]{display:none !important;}
-@media (min-width:1140px){.arrow{display:grid;}}
+@media (min-width:1280px){.arrow{display:grid;}}
 
 .dots{position:fixed;z-index:40;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));translate:-50% 0;display:flex;gap:2px;align-items:center;}
 .dot{width:22px;height:22px;display:grid;place-items:center;}
@@ -209,7 +209,7 @@ a{color:inherit;text-decoration:none;}
   .member{grid-template-columns:1fr;gap:18px;justify-items:center;text-align:center;}
   .portrait{width:min(150px,42vw);aspect-ratio:1/1.05;border-radius:26px;}
   .portrait .mono{font-size:80px;}
-  .portrait-emoji{width:42px;height:42px;font-size:22px;border-radius:14px;right:8px;bottom:8px;}
+  .portrait-emoji{width:40px;height:40px;font-size:21px;border-radius:13px;right:8px;top:8px;bottom:auto;}
   .portrait-tag{display:none;}
   .info{align-items:center;}
   .bio{font-size:14px;line-height:1.65;}
@@ -232,6 +232,7 @@ a{color:inherit;text-decoration:none;}
   .m-stat span{font-size:8.5px;letter-spacing:.1em;}
   .eyebrow{letter-spacing:.2em;font-size:10px;}
   .kicker{letter-spacing:.2em;font-size:10px;}
+  .motto{letter-spacing:.14em;font-size:10px;}
 }
 @media (max-width:420px){
   .top-links .lbl{display:none;}
